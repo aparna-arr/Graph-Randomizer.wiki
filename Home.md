@@ -4,14 +4,18 @@ To run:
 
 ./graphmaker <Number of Nodes>
 
-**Example**
+(install graphviz for dot -> png conversion)
 
-`./graphmaker 10`
+**Examples**
 
-output: output_graph.dot
-
-(install graphviz for visualization)
+`./graphmaker 5`
 
 `dot output_graph.dot -Tpng > output_graph.png`
 
-![](https://drive.google.com/file/d/0B8FMsn_BUtw0U2pWcDA4em9ZYlk/view?usp=sharing)
+![](https://drive.google.com/uc?id=0B8FMsn_BUtw0S3YzMlpMR1p0TEE)
+
+`./graphmaker 10`
+
+`dot output_graph.dot -Tpng > output_graph.png`
+
+![](https://drive.google.com/uc?id=0B8FMsn_BUtw0U2pWcDA4em9ZYlk)
