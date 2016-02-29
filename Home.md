@@ -2,7 +2,7 @@ Welcome to the Graph-Randomizer wiki!
 
 To run:
 
-./graphmaker <Number of Nodes>
+`./graphmaker <Number of Nodes>`
 
 (install graphviz for dot -> png conversion)
 
